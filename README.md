@@ -1,8 +1,9 @@
 # Lantern Courier — Dawn Archipelago
 
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/linshaoo/lantern-courier-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/linshaoo/lantern-courier-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/linshaoo/lantern-courier-flight/blob/main/LICENSE)
-[![Play offline](https://img.shields.io/badge/play-offline%20static%20files-teal.svg)](https://github.com/linshaoo/lantern-courier-flight/tree/main/game)
-[![make.fun](https://img.shields.io/badge/make.fun-best%20flight%20game-orange.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
 
 A complete, original flight game that runs in a desktop browser from static
 files — no build step, no network requests, no external assets.
